@@ -18,12 +18,12 @@ People who go out socially and want a simple way to coordinate with friends and 
 
 ## Product positioning
 
-**Your nights, your memories, your people.**
+**Where your friends go, your nights, your memories.**
 
 NightShot is not intended to be a clone of a general-purpose social network. Its focus is practical coordination, meaningful records, and memories.
 
 ## Current scope
 
-The documented experience includes Who's Out?, Calendar, Feed, Friends, Profile, night records, personal statistics, and Last Call recaps.
+The current experience includes Who's Out?, Calendar, Feed with comments and notifications, Friends, Profile, night records, study/work days, personal statistics, medals, and Recap summaries.
 
 This document describes product intent and project scope. It is not a guarantee that every feature is production-ready.

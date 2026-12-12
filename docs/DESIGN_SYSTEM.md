@@ -2,47 +2,52 @@
 
 ## Visual direction
 
-NightShot uses a dark, nightlife-inspired visual identity with bright accent colours and clear contrast.
+NightShot uses a dark, nightlife-inspired visual identity: a near-black background, amber/orange as the primary accent, neon pink as the secondary accent and cyan as a complementary accent, with orange → pink → purple gradients taken from the logo.
+
+## Accent colours (same in both themes)
+
+| Token | Value |
+|---|---|
+| Amber (primary) | #F5B841 |
+| Orange | #FF8A3D |
+| Neon pink | #FF3D9A |
+| Neon cyan | #3DE8FF |
+| Green (sober / success) | #5BD6A0 |
+| Red (danger) | #FF4D5E |
 
 ## Dark palette
 
 | Token | Value |
 |---|---|
-| Background | #09090D |
-| Secondary surface | #111118 |
-| Card surface | #17171F |
-| Border | #292934 |
-| Primary accent | #FF8A24 |
-| Pink accent | #F04483 |
-| Purple accent | #A78BFA |
-| Primary text | #FFFFFF |
-| Secondary text | #A1A1AA |
-| Disabled text | #62626F |
+| Background | #121214 |
+| Surface | #1B1B1F |
+| Raised surface | #24242A |
+| Border | #2E2E36 |
+| Primary text | #F5F1E8 |
+| Secondary text | #9A968E |
+| Faint text | #5E5B56 |
 
 ## Light palette
 
 | Token | Value |
 |---|---|
-| Background | #F7F7FA |
+| Background | #F7F3EE |
 | Surface | #FFFFFF |
-| Border | #E5E5EB |
-| Primary accent | #E87512 |
-| Pink accent | #D92F70 |
-| Purple accent | #8056D9 |
-| Primary text | #18181F |
-| Secondary text | #666675 |
-| Disabled text | #A0A0AA |
+| Raised surface | #F2ECE4 |
+| Border | #E5DDD2 |
+| Primary text | #1B1713 |
+| Secondary text | #6E675E |
+| Faint text | #A49C90 |
 
 ## Theme behaviour
 
-The application follows the operating system appearance (System Default). The UI should respond to system appearance changes and should not expose a manual theme override if System Default is the product decision.
+The application follows the operating system appearance (System Default) and switches live. The sign-in screen is always dark, with a cinematic background.
 
 ## Design principles
 
 - Strong readability and contrast.
 - Consistent semantic colour tokens.
-- Clear hierarchy and touch targets.
-- Reusable components.
+- Clear hierarchy and comfortable touch targets.
+- Neon effects used sparingly.
+- Reusable components (sheets, cards, state views).
 - Avoid visual patterns that make the product feel like a generic social-media clone.
-
-These tokens record the current design direction and should be checked against the actual app before treating them as final implementation specifications.

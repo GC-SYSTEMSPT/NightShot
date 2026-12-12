@@ -2,27 +2,27 @@
 
 This is a planning document, not a promise of delivery dates.
 
-## Product refinement
+## Done
 
-- Refine the Who's Out? planning and status flow.
-- Improve how friends coordinate around a plan.
-- Clarify plan expiration and stale-status behaviour.
-- Improve calendar navigation and night-history discovery.
+- Who's Out? plans with duration, audience and invitations.
+- Calendar search and filters; local drafts.
+- Comments with replies, reactions and in-app real-time notifications.
+- Invite link and QR code; friend suggestions and favourites.
+- Study / Work days with their own statistics.
+- Experience-based medals.
+- Recap summaries and sharing.
+- Blocking, reporting and account deletion.
+- Row Level Security reviewed and tested with separate test identities.
+- Unit tests for statistics, filters, recaps and medals.
+- New sign-in experience with password recovery.
 
-## Experience
+## Next
 
-- Polish empty, loading, and error states.
-- Improve accessibility and visual consistency.
-- Review translations and copy across the app.
-- Refine Last Call summaries and sharing.
-
-## Reliability and trust
-
-- Audit Supabase Row Level Security.
-- Verify photo visibility and storage permissions.
-- Add meaningful automated tests.
-- Validate statistics and expense calculations.
-- Prepare release and privacy documentation.
+- Public beta distribution (TestFlight) and Sign in with Apple.
+- Push notifications.
+- Events, private groups and a night map.
+- Accessibility and copy review across the app.
+- Age confirmation, privacy policy and data export.
 
 ## Portfolio
 

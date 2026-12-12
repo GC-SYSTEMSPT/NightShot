@@ -1,6 +1,6 @@
 # NightShot
 
-> Your nights, your memories, your people.
+> Where your friends go, your nights, your memories.
 
 **NightShot** is a mobile application focused on nightlife coordination, shared experiences, and personal memories. It helps friends see who is going out, coordinate plans, and keep a record of their nights.
 
@@ -11,7 +11,7 @@ This public repository is a **portfolio and project-presentation page**. It does
 - **Platform:** Mobile application
 - **Core idea:** Coordinate nights out with friends and preserve memories
 - **Developer:** GC-SYSTEMSPT
-- **Status:** In development
+- **Status:** In development — private beta on iOS
 
 ## Core experience
 
@@ -21,18 +21,21 @@ This public repository is a **portfolio and project-presentation page**. It does
 | Calendar | Keep track of nights and planned activities. |
 | Feed | See relevant activity and shared night records from friends. |
 | Friends | Find friends and view their shared activity. |
-| Profile | Review personal activity, statistics, achievements, and memories. |
-| Last Call | Create a recap of a period of activity and memories. |
+| Profile | Review personal activity, statistics, medals, and memories. |
+| Recap | Turn a month, a year or an event into a shareable summary card. |
+| Study / Work | Log study or work days instead of going out, with their own private stats. |
+| Comments & notifications | React, comment and reply to friends' nights, with in-app real-time notifications. |
 
 ## Technology
 
 The project uses the following technologies, as identified during development:
 
 - **Expo / React Native** — mobile application foundation
-- **Expo Router** — navigation
-- **TypeScript** — application language
-- **Supabase Auth / Database** — authentication and data services
-- **AsyncStorage** — local persistence
+- **Expo Router** — file-based navigation and deep links
+- **TypeScript** (strict) — application language
+- **Supabase** — Postgres database, Auth (email and Google sign-in), Storage and Realtime
+- **Row Level Security** — every table protected by per-user access policies
+- **AsyncStorage** — session persistence and local drafts
 
 ## Product principles
 
